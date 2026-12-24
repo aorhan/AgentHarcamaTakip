@@ -1,0 +1,1284 @@
+html {
+  background-color: #eafaff;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background-color: #eafaff;
+  font-size: 16px;
+}
+main {
+  max-width: 740px;
+  margin: auto;
+  padding: 26px clamp(12px, 4vw, 32px);
+}
+header,
+b,
+li,
+nav,
+section {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+header {
+  justify-content: space-between;
+}
+i {
+  display: grid;
+  place-items: center;
+  background: #193453;
+  color: white;
+  font: bold 18px var(--body);
+  border-radius: 13px;
+  width: 39px;
+  height: 39px;
+  flex: none;
+}
+small {
+  border-radius: 20px;
+}
+section {
+  align-items: stretch;
+}
+button,
+input {
+  font: inherit;
+  border: none;
+  border-radius: 12px;
+  min-height: 44px;
+}
+button {
+  cursor: pointer;
+  color: inherit;
+  background: transparent;
+  font-size: 14px;
+  flex: 1;
+  padding: 4px;
+}
+section button {
+  text-align: left;
+  border-radius: 18px;
+  min-height: 118px;
+  overflow-wrap: anywhere;
+}
+strong {
+  display: block;
+}
+nav {
+  padding: 4px;
+  gap: 0;
+}
+nav button {
+  font-size: clamp(12px, 3.5vw, 15px);
+}
+button[aria-pressed="true"] {
+  font-weight: bold;
+}
+input {
+  padding: 12px;
+  width: 100%;
+}
+ul {
+  border-radius: 18px;
+  margin-top: 12px;
+}
+li + li {
+  border-top: 1px solid #edf0f6;
+}
+li div {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+li b {
+  max-width: 42%;
+  overflow-wrap: anywhere;
+}
+span {
+  display: block;
+  font-size: 13px;
+  font-weight: 400;
+  margin-top: 5px;
+}
+:focus-visible {
+  outline-offset: 2px;
+}
+body {
+  min-height: 100vh;
+}
+main {
+  padding-top: 19px;
+}
+header i {
+  background: #5d3ee9;
+  border-radius: 50%;
+  height: 34px;
+  width: 34px;
+}
+section button,
+section button + button {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background: linear-gradient(130deg, #6034de, #7d36ce);
+  color: white;
+  padding: 14px;
+  font-size: 14px;
+  letter-spacing: -0.2px;
+  font-weight: bold;
+}
+section button + button {
+  background: linear-gradient(130deg, #99f8dc, #4de2cc);
+  color: #053e3d;
+}
+section button:after {
+  content: "";
+  position: absolute;
+  width: 108px;
+  height: 108px;
+  bottom: -60px;
+  right: -55px;
+  border-radius: 50%;
+  border: 17px solid #ffffff29;
+}
+em {
+  font: bold 17px var(--body);
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #ffffff40;
+  margin-bottom: 9px;
+}
+strong {
+  font-size: clamp(21px, 6.5vw, 28px);
+  margin-top: 7px;
+  letter-spacing: -0.6px;
+  max-width: 100%;
+}
+strong + strong {
+  margin-top: 3px;
+  font-size: 16px;
+  letter-spacing: 0;
+}
+nav {
+  border-radius: 16px;
+}
+h2 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 24px 0 12px;
+}
+h2 small {
+  padding: 4px 8px;
+  font-size: 13px;
+}
+input {
+  border-color: #dcd9ef;
+  border-radius: 15px;
+  min-height: 46px;
+}
+ul {
+  padding: 0 14px;
+}
+li {
+  gap: 13px;
+  padding: 16px 0;
+  font-size: 16px;
+}
+svg {
+  flex: none;
+}
+li b {
+  font-size: 15px;
+}
+@media (max-width: 350px) {
+  section button,
+  section button + button {
+    padding: 12px 10px;
+    font-size: 13px;
+  }
+  li {
+    gap: 8px;
+    font-size: 14px;
+  }
+  li b {
+    font-size: 14px;
+  }
+  ul {
+    padding: 0 9px;
+  }
+}
+body {
+  font-family: var(--body);
+  font-variant-numeric: tabular-nums;
+}
+.pages {
+  gap: 0;
+}
+.pages button {
+  flex: auto;
+  font-size: clamp(11px, 3.25vw, 15px);
+  padding: 0 4px;
+  min-height: 46px;
+}
+.finance {
+  overflow-wrap: anywhere;
+}
+.finance p {
+  font-size: 14px;
+  line-height: 1.55;
+}
+.filters {
+  display: flex;
+  gap: 9px;
+  margin: 18px 0 12px;
+}
+label {
+  flex: 1;
+  min-width: 0;
+  font-weight: 600;
+  font-size: 13px;
+}
+select {
+  display: block;
+  margin-top: 6px;
+  width: 100%;
+  padding: 0 7px;
+  height: 46px;
+  border-radius: 13px;
+  font: inherit;
+  font-size: 16px;
+}
+article,
+details {
+  margin: 12px 0;
+  padding: 16px;
+  border-radius: 19px;
+}
+.ring {
+  width: 154px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  margin: 13px auto;
+  display: grid;
+  place-items: center;
+}
+.ring div {
+  width: 70%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-weight: 650;
+  font-size: 14px;
+}
+article ul {
+  box-shadow: none;
+  margin: 0;
+  padding: 0;
+}
+article li,
+article li b {
+  font-size: 14px;
+  gap: 7px;
+}
+article li {
+  padding: 11px 0;
+}
+article li b {
+  margin-left: auto;
+}
+article li span,
+article li:first-child span {
+  margin: 0;
+  width: 53px;
+  text-align: right;
+  font-weight: 500;
+  flex: none;
+}
+u {
+  height: 10px;
+  width: 10px;
+  border-radius: 50%;
+  flex: none;
+}
+.bar {
+  display: grid;
+  grid-template-columns: 56px 1fr minmax(85px, auto);
+  font-size: 13px;
+  gap: 8px;
+  align-items: center;
+  padding: 7px 0;
+}
+.bar div {
+  height: 10px;
+  border-radius: 8px;
+}
+details {
+  padding: 0 15px;
+}
+summary {
+  cursor: pointer;
+  padding: 17px 0;
+  font-size: 15px;
+}
+summary b {
+  float: right;
+  display: block;
+  margin-left: 6px;
+}
+summary:after {
+  content: "";
+  display: block;
+  clear: both;
+}
+summary b span {
+  margin: 0;
+  font-size: 15px;
+}
+.plan {
+  padding: 12px 0;
+  border-top: 1px solid #ebe8f8;
+  font-size: 14px;
+}
+.plan b {
+  margin-bottom: 8px;
+}
+@media (max-width: 350px) {
+  article {
+    padding: 11px;
+  }
+  article li,
+  article li b {
+    font-size: 12px;
+  }
+  .filters select {
+    font-size: 14px;
+  }
+  summary,
+  summary b span {
+    font-size: 13px;
+  }
+}
+h1,
+h2 {
+  font-family: var(--heading);
+  letter-spacing: -0.035em;
+}
+h1 {
+  line-height: 1.15;
+}
+h2 {
+  font-size: 22px;
+}
+.pages svg {
+  display: none;
+}
+.pages button:focus-visible {
+  outline-offset: 1px;
+}
+@media (max-width: 760px) {
+  html {
+    --dock: calc(86px + env(safe-area-inset-bottom, 0px));
+    scroll-padding-bottom: var(--dock);
+  }
+  main {
+    padding-bottom: var(--dock);
+    padding-top: calc(16px + env(safe-area-inset-top, 0px));
+  }
+  .pages {
+    position: fixed;
+    z-index: 10;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    display: grid;
+    grid-template-columns: 1fr 1.22fr 1fr 1fr;
+    padding: 7px max(5px, env(safe-area-inset-right))
+      calc(7px + env(safe-area-inset-bottom))
+      max(5px, env(safe-area-inset-left));
+    box-shadow: 0 -4px 20px #2e1a7512;
+  }
+  .pages button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    height: 56px;
+    padding: 0 1px;
+    min-width: 0;
+    font-size: clamp(11px, 3.1vw, 14px);
+    font-weight: 600;
+    color: #59546e;
+  }
+  .pages button[aria-current] {
+    box-shadow: none;
+    font-weight: 750;
+  }
+  .pages svg {
+    display: block;
+  }
+  .pages button[aria-current] svg {
+    stroke-width: 2.4;
+  }
+  section {
+    margin-top: 12px;
+  }
+}
+button,
+input,
+select,
+option,
+input::placeholder {
+  font-family: var(--body);
+}
+li b,
+strong,
+data,
+article li span {
+  font-family: var(--numbers);
+  font-variant-numeric: tabular-nums;
+}
+/* Mobil listede yazı ailesinden bağımsız satır aralığı. */
+main > ul li {
+  line-height: 1.2;
+  padding-block: 14px;
+}
+main > ul li span {
+  line-height: 1.2;
+}
+section button,
+main > input,
+main > h2 {
+  line-height: 1.2;
+}
+main > ul li {
+  position: relative;
+}
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+dialog {
+  border-radius: 20px;
+  width: min(94vw, 510px);
+  max-height: calc(
+    95dvh - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)
+  );
+  padding: 0 15px 20px;
+  overscroll-behavior: contain;
+  overflow-wrap: anywhere;
+}
+dialog header {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  padding: 12px 0;
+}
+dialog header h2,
+dialog article h3 {
+  margin: 0;
+}
+dialog header button {
+  flex: none;
+  padding: 0 12px;
+  font-weight: bold;
+}
+dialog article h3 {
+  margin-bottom: 9px;
+  font-size: 15px;
+}
+dialog p {
+  font-size: 14px;
+}
+dialog article > div + div {
+  margin-top: 9px;
+}
+.ledger {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+.ledger > div:last-child {
+  text-align: right;
+}
+.ledger b {
+  display: block;
+}
+main > ul {
+  padding-inline: 0;
+}
+main > ul li {
+  padding: 0;
+}
+.serviceRow,
+.statement button,
+.spending {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  width: 100%;
+  padding: 14px 12px;
+  gap: 10px;
+  font: inherit;
+  min-height: 56px;
+}
+.serviceRow em {
+  font: normal 22px var(--body);
+}
+li .rowName,
+li:first-child .rowName {
+  margin: 0;
+  font: inherit;
+  color: inherit;
+  min-width: 0;
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+.serviceRow b {
+  font-family: var(--numbers);
+}
+.statement {
+  padding: 0;
+}
+.statement button,
+.spending {
+  display: block;
+  overflow-wrap: anywhere;
+}
+.spending {
+  background: #eef3ff;
+  color: #252452;
+  font-size: 14px;
+  font-weight: 650;
+  border-radius: 17px;
+  padding: 13px 16px;
+}
+.spending span {
+  color: #45347a;
+}
+.spending data {
+  font-size: 18px;
+  font-weight: 650;
+}
+.allRows {
+  flex: none;
+  margin-left: auto;
+  padding: 0 9px;
+  font-weight: 700;
+}
+@media (max-width: 350px) {
+  .serviceRow {
+    padding-inline: 8px;
+    gap: 6px;
+  }
+  .serviceRow svg {
+    width: 28px;
+  }
+}
+.cardNets {
+  font-size: 14px;
+  margin: 12px 0;
+}
+.cardNets > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 5px 0;
+}
+.monthlyCost h2 {
+  font-size: 17px;
+  letter-spacing: 0;
+  margin: 0;
+}
+.monthlyCost div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 16px;
+  margin-top: 8px;
+}
+.monthlyCost data {
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.monthlyCost p {
+  margin: 8px 0 0;
+  font-size: 13px;
+}
+nav.viewTabs {
+  display: grid;
+  grid-template-columns: 1fr 1.8fr 1fr 1.2fr;
+}
+nav.viewTabs button {
+  padding: 4px 2px;
+  min-width: 0;
+  min-height: 44px;
+}
+.searchBar {
+  position: relative;
+  margin-top: 12px;
+}
+.searchBar input {
+  padding-right: 80px;
+}
+.searchBar span {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 12px;
+  pointer-events: none;
+}
+.searchBar:has(input:focus) span,
+.searchBar:has(input:not(:placeholder-shown)) span {
+  display: none;
+}
+.searchBar input:focus,
+.searchBar input:not(:placeholder-shown) {
+  padding-right: 12px;
+}
+.forecast {
+  display: inline-block;
+  font-size: 12px;
+  padding: 4px 7px;
+  margin-left: 7px;
+}
+summary:has(.forecast) b {
+  float: none;
+  display: block;
+  margin: 8px 0 0;
+}
+
+/* Koyu tema: tek zemin, tek vurgu rengi, gradyan yok. */
+:root {
+  color-scheme: dark;
+  --bg: #0e0f13;
+  --card: #181a20;
+  --raised: #20232b;
+  --line: #262932;
+  --ink: #f2f3f5;
+  --sub: #a3a7b2;
+  --accent: #b8f15a;
+  --accent-ink: #0e0f13;
+  --accent-soft: #23291a;
+  --positive: #8be3a8;
+}
+html,
+body {
+  background: var(--bg);
+  color: var(--ink);
+}
+body {
+  background-image: none;
+}
+span,
+label,
+.finance p,
+dialog p {
+  color: var(--sub);
+}
+small {
+  background: transparent;
+  color: var(--sub);
+  border: 1px solid var(--line);
+  font-weight: 600;
+  font-size: 12px;
+  padding: 4px 10px;
+}
+h1 {
+  font-size: 34px;
+  margin: 14px 0 18px;
+}
+h2 small {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 0;
+}
+section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 8px 0 4px;
+}
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.monthlyCost,
+section button.monthlyCost {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  width: 100%;
+  min-height: 0;
+  margin: 0;
+  padding: 20px;
+  border-radius: 20px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  text-align: left;
+  font-weight: 400;
+}
+div.monthlyCost {
+  margin: 4px 0 14px;
+}
+.monthlyCost:after {
+  display: none;
+}
+.monthlyCost .costTitle {
+  font: 600 13px var(--body);
+  letter-spacing: 0;
+  margin: 0;
+  color: inherit;
+}
+.monthlyCost .costTotals {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin: 2px 0 0;
+}
+.monthlyCost data {
+  color: inherit;
+  font-size: clamp(30px, 9vw, 38px);
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+.monthlyCost data + data {
+  font-size: 18px;
+}
+.monthlyCost .costLine {
+  display: block;
+  margin: 4px 0 0;
+  font-size: 13px;
+}
+.tile,
+section .tile {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  min-height: 0;
+  margin: 0;
+  padding: 16px;
+  border-radius: 20px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--ink);
+  font-weight: 400;
+}
+.tile:after {
+  display: none;
+}
+.tile span {
+  margin: 0;
+  font-size: 12px;
+  color: var(--sub);
+}
+.tile .tileTitle {
+  font-size: 13px;
+}
+.tile strong {
+  margin: 0;
+  font-size: clamp(17px, 5vw, 21px);
+  color: var(--ink);
+}
+.tile strong + strong {
+  font-size: 15px;
+}
+nav,
+nav.viewTabs {
+  background: var(--card);
+  border: 1px solid var(--line);
+}
+nav button {
+  color: var(--sub);
+}
+button[aria-pressed="true"],
+nav button[aria-pressed="true"] {
+  background: var(--raised);
+  color: var(--ink);
+  box-shadow: none;
+}
+input,
+select {
+  background: var(--card);
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+input::placeholder {
+  color: var(--sub);
+}
+.searchBar span {
+  color: var(--sub);
+}
+ul,
+article,
+details,
+dialog {
+  background: var(--card);
+  border: 1px solid var(--line);
+  box-shadow: none;
+  color: var(--ink);
+}
+article ul {
+  border: 0;
+}
+li + li,
+.plan,
+.ledger {
+  border-color: var(--line);
+}
+li i,
+li:nth-child(even) i {
+  background: var(--raised);
+  color: var(--ink);
+}
+.serviceRow > svg,
+.serviceRow > i {
+  width: 40px;
+  height: 40px;
+  padding: 8px;
+  border-radius: 11px;
+  background: #fff;
+}
+.serviceRow > i {
+  background: var(--raised);
+}
+li:first-child span {
+  color: var(--positive);
+}
+.serviceRow:hover,
+.statement button:hover {
+  background: var(--raised);
+}
+button:hover {
+  filter: none;
+}
+.serviceRow em,
+.allRows,
+summary b span,
+article strong,
+.plan b,
+dialog article h3 {
+  color: var(--accent);
+}
+.ring div {
+  background: var(--card);
+}
+.bar div {
+  background: var(--accent-soft);
+}
+.bar div div {
+  background: var(--accent);
+}
+dialog header button {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+dialog header {
+  background: var(--card);
+}
+dialog::backdrop {
+  background: #000000a6;
+}
+p[role="alert"] {
+  color: #f5b971;
+}
+:focus-visible,
+.pages button:focus-visible {
+  outline: 3px solid var(--accent);
+}
+.pages {
+  background: var(--card);
+}
+.pages button {
+  color: var(--sub);
+}
+.pages button[aria-current] {
+  color: var(--accent);
+}
+@media (max-width: 760px) {
+  .pages {
+    background: #14161b;
+    border-radius: 0;
+  }
+  .pages button[aria-current] {
+    background: transparent;
+    color: var(--accent);
+  }
+}
+@media (max-width: 350px) {
+  .tiles {
+    gap: 8px;
+  }
+  .tile,
+  section .tile {
+    padding: 12px;
+  }
+}
+.monthlyCost span {
+  color: inherit;
+}
+.monthlyCost .costLine {
+  color: #2d3a12;
+}
+.serviceRow em {
+  background: none;
+  width: auto;
+  margin: 0;
+  color: var(--sub);
+}
+.tile data {
+  font-size: inherit;
+  font-weight: inherit;
+}
+.tile > * {
+  margin: 0;
+  line-height: 1.25;
+}
+article li span,
+article li:first-child span {
+  color: var(--sub);
+}
+/* İnce ayar: C'deki gibi Manrope, daha hafif kalınlıklar, çizgisiz alt menü. */
+:root {
+  --body: "Manrope Variable", sans-serif;
+  --heading: "Space Grotesk Variable", var(--body);
+  --numbers: var(--body);
+}
+:root :is(li b, strong, data) {
+  font-weight: 600;
+}
+h1 {
+  margin-top: 4px;
+  font-weight: 600;
+}
+h2 {
+  font-weight: 600;
+}
+li,
+main > ul li {
+  font-weight: 600;
+}
+li span,
+.rowName span {
+  font-weight: 400;
+}
+li:first-child span {
+  font-weight: 500;
+}
+nav button,
+.pages button {
+  font-weight: 500;
+}
+nav button[aria-pressed="true"],
+.pages button[aria-current] {
+  font-weight: 600;
+}
+.monthlyCost data {
+  font-weight: 700;
+}
+.monthlyCost data + data,
+.tile strong,
+summary,
+article li {
+  font-weight: 600;
+}
+.pages,
+nav.pages {
+  border: 0;
+  box-shadow: none;
+}
+@media (max-width: 760px) {
+  .pages {
+    border-top: 0;
+  }
+}
+.spendTabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 4px 0 12px;
+}
+.spendTabs button {
+  min-height: 44px;
+}
+/* İptal ve sabit borç işlemleri */
+.subAction {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 4px 0 12px;
+}
+.subAction span {
+  margin: 0;
+  font-size: 13px;
+}
+button.primary,
+button.danger {
+  flex: none;
+  width: 100%;
+  font-weight: 600;
+  font-size: 15px;
+  border-radius: 14px;
+  min-height: 48px;
+}
+button.primary {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+button.danger {
+  background: transparent;
+  color: #ff8a8a;
+  border: 1px solid #5a2a2e;
+}
+button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+.debts h2 {
+  margin-top: 4px;
+}
+.debts ul {
+  padding: 0 14px;
+}
+.debtRow {
+  gap: 12px;
+  padding: 14px 0;
+}
+.debtRow .rowName {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  color: var(--ink);
+}
+button.ghost {
+  flex: none;
+  min-height: 36px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 99px;
+  color: var(--sub);
+  font-size: 13px;
+  font-weight: 600;
+}
+.debtForm {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+.debtForm label input {
+  margin-top: 6px;
+  font-size: 16px;
+}
+.debtForm .filters {
+  margin: 0;
+}
+.formActions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.formActions button:first-child {
+  border: 1px solid var(--line);
+  color: var(--ink);
+}
+.debtTotal {
+  font-size: 14px;
+  color: var(--sub);
+  text-align: right;
+}
+.debtRow .rowName span,
+.debtRow:first-child .rowName span {
+  color: var(--sub);
+}
+
+/* Kaydırmada alt menünün ve sayfanın esnemesini engelle (iOS) */
+html,
+body {
+  overscroll-behavior-y: none;
+}
+/* Taksit kalem sayısı */
+em.count {
+  place-items: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  margin-right: 8px;
+  border-radius: 11px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font: 600 12px/1 var(--body);
+  font-style: normal;
+  vertical-align: 1px;
+  box-sizing: border-box;
+}
+.plan.debt b {
+  color: var(--ink);
+}
+.plan > span,
+.plan.debt span {
+  display: block;
+  color: var(--sub);
+}
+.catBar {
+  height: 6px;
+  margin: 0 0 6px;
+  border-radius: 3px;
+  background: var(--raised);
+  overflow: hidden;
+}
+.catBar div {
+  height: 100%;
+  background: var(--accent);
+}
+.planCats summary b {
+  margin-left: auto;
+}
+b > em.count,
+summary > em.count {
+  margin-right: 0;
+  vertical-align: middle;
+}
+summary > em.count {
+  margin-right: 8px;
+}
+b:has(> em.count),
+summary:has(> em.count) {
+  align-items: baseline;
+}
+em.count {
+  line-height: 22px;
+  display: inline-block;
+  text-align: center;
+}
+/* Ekstre kartlarında banka rozeti */
+.statement button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.statement button > div {
+  min-width: 0;
+}
+i.bank {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+  background: var(--raised);
+  color: var(--ink);
+  font: 600 13px/1 var(--body);
+  font-style: normal;
+  letter-spacing: -0.02em;
+}
+i.bank.logo {
+  width: 84px;
+  padding: 7px 9px;
+  background: #fff;
+  box-sizing: border-box;
+}
+i.bank.logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Taksit kalemleri: düzenli satırlar */
+.planItem {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 2px 12px;
+  padding: 12px 0 10px;
+  border-top: 1px solid var(--line);
+}
+.plan > b + .planItem,
+.plan > b + span + .planItem {
+  margin-top: 6px;
+}
+.planItem strong {
+  display: block;
+  font-weight: 500;
+  font-size: 15px;
+  color: var(--ink);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.planItem small {
+  display: block;
+  border: 0;
+  padding: 0;
+  background: none;
+  border-radius: 0;
+  font-weight: 400;
+  margin-top: 2px;
+  font-size: 13px;
+  color: var(--sub);
+}
+.planAmount {
+  text-align: right;
+}
+.planAmount strong {
+  font-variant-numeric: tabular-nums;
+}
+.planProgress {
+  grid-column: 1 / -1;
+  height: 3px;
+  margin-top: 8px;
+  border-radius: 2px;
+  background: var(--raised);
+  overflow: hidden;
+}
+.planProgress div {
+  height: 100%;
+  background: var(--accent);
+  opacity: 0.7;
+}
+
+.login {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 360px;
+  padding-top: 18vh;
+}
+.login input {
+  margin: 6px 0 14px;
+  font-size: 16px;
+}
+.demoNote {
+  margin: 28px 0 0;
+  font-size: 13px;
+  text-align: center;
+  color: var(--sub);
+}
+
+li.empty,
+p.empty {
+  color: var(--sub);
+  font-size: 15px;
+  font-weight: 400;
+}
+main > ul li.empty {
+  padding: 18px 14px;
+}

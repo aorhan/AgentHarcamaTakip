@@ -1,0 +1,16 @@
+Banka logoları Wikimedia Commons'tan alınmıştır. Logolar ilgili bankaların ticari
+markalarıdır; burada yalnızca kartın bankasını göstermek için
+kullanılır.
+
+garanti    https://upload.wikimedia.org/wikipedia/commons/1/12/Garanti_Bankas%C4%B1_Logo.svg
+vakifbank  https://upload.wikimedia.org/wikipedia/commons/0/04/Vak%C4%B1fbank_logo.svg
+isbank     https://upload.wikimedia.org/wikipedia/commons/2/24/T%C3%BCrkiye_%C4%B0%C5%9F_Bankas%C4%B1_logo.svg
+akbank     https://upload.wikimedia.org/wikipedia/commons/7/7b/Akbank_logo_2025.svg
+ziraat     https://upload.wikimedia.org/wikipedia/commons/5/5f/Ziraat_Bankas%C4%B1_2025_Logo.svg
+halkbank   https://upload.wikimedia.org/wikipedia/commons/3/39/Halkbank_logo.svg
+qnb        https://upload.wikimedia.org/wikipedia/commons/8/8f/QNB_Logo.svg
+denizbank  https://upload.wikimedia.org/wikipedia/commons/9/9d/DenizBank_logo_2026.svg
+enpara     https://upload.wikimedia.org/wikipedia/commons/2/24/Enpara.com_Logo.svg
+
+Herhangi bir banka ile ortaklık yoktur. Logosu Commons'ta olmayan bankalar için
+yalnızca kısaltma rozeti gösterilir.

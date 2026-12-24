@@ -1,0 +1,12 @@
+node_modules
+.next
+.env*
+.git
+*.pem
+*.key
+!.env.example
+tsconfig.tsbuildinfo
+next-env.d.ts
+servis-hesabi*.json
+.netlify
+.vercel

@@ -1,0 +1,9 @@
+node_modules
+.next
+.env*
+.git
+*.pem
+*.key
+servis-hesabi*.json
+.netlify
+.vercel

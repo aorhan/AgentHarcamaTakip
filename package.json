@@ -1,0 +1,36 @@
+{
+  "name": "agent-harcama-takip",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev -H 127.0.0.1",
+    "build": "next build --webpack",
+    "start": "next start -H 127.0.0.1",
+    "kur": "node scripts/kur.mjs",
+    "kontrol": "node scripts/kontrol.mjs",
+    "yazici": "node scripts/yazici.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "setup": "node scripts/kur.mjs",
+    "check": "node scripts/kontrol.mjs",
+    "writer": "node scripts/yazici.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@fontsource-variable/space-grotesk": "^5.3.1",
+    "google-auth-library": "^11.4.1",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "prettier": "^3.10.3",
+    "typescript": "^5.9.3"
+  },
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "engines": {
+    "node": ">=22.18"
+  }
+}
